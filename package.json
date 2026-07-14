@@ -1,0 +1,12 @@
+{
+  "name": "custom-url-shortener",
+  "version": "1.0.0",
+  "description": "A self-hosted, custom URL shortener with a web dashboard, custom aliases, and click tracking.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
